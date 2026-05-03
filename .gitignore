@@ -19,6 +19,8 @@ temp/
 *.tmp
 
 # Related to Minecraft
-# 서버 환경에서 실행 시 생성되는 로그나 잠금 파일
 logs/
 *.lock
+
+# claude
+.claude/
