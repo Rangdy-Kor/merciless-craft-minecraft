@@ -1,0 +1,24 @@
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# OS Temp File
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Datapack Build & Temp File
+.cache/
+build/
+dist/
+temp/
+*.tmp
+
+# Related to Minecraft
+# 서버 환경에서 실행 시 생성되는 로그나 잠금 파일
+logs/
+*.lock
